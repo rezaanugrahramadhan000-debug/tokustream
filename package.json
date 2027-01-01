@@ -1,0 +1,20 @@
+{
+  "name": "tokustream-web",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "undici": "^6.21.0",
+    "axios": "^1.7.9",
+    "jszip": "^3.10.1",
+    "puppeteer": "^24.0.0"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.5"
+  }
+}
